@@ -3,6 +3,18 @@
     <channel>
         <title>Uplink</title>
         <item>
+            <title>0.3.1</title>
+            <pubDate>Mon, 21 Dec 2026 15:53:28 +0100</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink-0.3.1.html</sparkle:releaseNotesLink>
+            <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink-0.3.1.zip" length="2453266" type="application/octet-stream" sparkle:edSignature="X3dR+32vCz/gHvDZlE+UljB7YhOxKu86oE6uQhBv/tZT9JT6Khd0K/Zz6a4tipVgAWmxmyWNFdH0tc/S06grAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink4-3.delta" sparkle:deltaFrom="3" length="222334" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="glGA4o6BfgTTq4lSCBN7so/IQCv32ZC24Ta0utLVSHYCH0HF29BanKHDQPS9O1GnWrbOz+zDozkHY+eMTos7Dw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.3.0</title>
             <pubDate>Mon, 21 Dec 2026 14:58:26 +0100</pubDate>
             <sparkle:version>3</sparkle:version>
