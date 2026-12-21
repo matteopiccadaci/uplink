@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Uplink</title>
+        <item>
+            <title>0.3.0</title>
+            <pubDate>Mon, 21 Dec 2026 14:58:26 +0100</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink-0.3.0.html</sparkle:releaseNotesLink>
+            <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink-0.3.0.zip" length="2430308" type="application/octet-stream" sparkle:edSignature="/2yPiaUDHYNYjARVrZNZxokoqIdW9Ck6srpgvJDQXQi2ZZEAu2ISd5GcRM1DcDSCI0BV/0L6pafQQzXSHR4qCg=="/>
+        </item>
+    </channel>
+</rss>
