@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="color-scheme" content="light dark"><style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,sans-serif;margin:12px}h3{margin:.2em 0 .4em}ul{padding-left:1.2em;margin:.2em 0}</style></head>
+<body>
+<h3>Uplink 0.8.0</h3>
+<ul>
+  <li>Il Mac resta raggiungibile anche dopo un aggiornamento: quando si apre, Uplink accende l'hosting da solo (Impostazioni › General › «Start Hosting When Uplink Opens», acceso di serie).</li>
+  <li>Nuova opzione «Open at Login»: Uplink si apre quando accedi al Mac. È spenta di serie; accendila se usi il Mac da fuori casa.</li>
+  <li>Dalla prossima versione, gli aggiornamenti automatici si installano dopo 30 secondi senza nessun iPad o iPhone collegato, e Uplink si riapre da solo. Finora si installavano solo alla chiusura di Uplink, che poi restava chiuso.</li>
+  <li>Fuori casa (Tailscale, hotspot del telefono) i primi secondi di una sessione non vanno più a scatti. Se l'iPad risponde in 60 ms o più, il video parte da 6 Mbps invece che dal massimo scelto; prima, all'inizio di ogni sessione, si perdeva fino al 90 % dei pacchetti.</li>
+  <li>Con perdite molto forti la qualità scende subito di quanto serve, invece che un poco alla volta.</li>
+  <li>Su una rete lenta la qualità può scendere fino a 1,5 Mbps invece di fermarsi a 4 Mbps. Poi risale con cautela vicino al limite trovato, quindi gli scatti periodici sono meno.</li>
+  <li>Le normali oscillazioni della rete mobile non abbassano più la qualità.</li>
+  <li>In casa, sulla stessa rete Wi-Fi, non cambia nulla.</li>
+  <li>Con l'app 0.8.0 per iPhone e iPad: se tocchi vicino all'angolo di una finestra, i pulsanti per chiudere, ridurre e ingrandire diventano grandi; un colpetto di lato o verso l'alto sulla barra del titolo affianca la finestra. Si spegne in Impostazioni › Security › «Touch Window Controls» e richiede il permesso Accessibilità.</li>
+  <li>Con l'app 0.8.0 per iPhone e iPad: quando lavori con il dito o con l'Apple Pencil, la freccia del Mac sparisce dal video. Torna appena usi un mouse, un trackpad o il dito come trackpad.</li>
+  <li>Il banner «Controlled by…» resta dove lo trascini, anche nelle sessioni successive. Si spegne in Impostazioni › Security › «Show Session Banner».</li>
+  <li>Testi rivisti in tutta l'app e validi anche per iPhone. Alcune voci hanno un nome nuovo: «Match iPad Resolution» ora è «Allow Virtual Screen», «Paired iPads» è «Paired Devices», nel suono «iPad Only» è «Connected Device Only».</li>
+</ul>
+</body></html>

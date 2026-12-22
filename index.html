@@ -3,10 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Uplink</title>
 <style>
-  :root { color-scheme: light dark; --bg: #F4F3FF; --fg: #1E1770; --muted: #5B5880; --accent: #3022B0; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #0B0828; --fg: #ECEBFF; --muted: #A9A6CF; --accent: #9C90FF; } }
+  /* Neutral page and text like Apple's own pages; the only colour is the app's accent on the link
+     (AccentColor: #4B40D8 light, #968EFF dark). Contrast: muted 5.1:1 on white, 8.2:1 on black; link 6.9:1 and 7.6:1. */
+  :root { color-scheme: light dark; --bg: #FFFFFF; --fg: #1D1D1F; --muted: #6E6E73; --accent: #4B40D8; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #000000; --fg: #F5F5F7; --muted: #A1A1A6; --accent: #968EFF; } }
   body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--bg); color: var(--fg);
          font: 17px/1.5 -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif; padding: 24px; box-sizing: border-box; }
   main { max-width: 32rem; }
@@ -18,9 +21,9 @@
 <body>
 <main>
   <h1>Uplink</h1>
-  <p>Il tuo Mac, al volo, dall'iPad: schermo, audio, tastiera e mouse, cifrati e diretti fra i tuoi dispositivi.</p>
+  <p>Il tuo Mac, al volo, dall'iPad o dall'iPhone. Uplink mostra lo schermo del Mac con il suo audio e ti fa usare il Mac con il tocco, la tastiera, il mouse e Apple Pencil. La connessione è cifrata e va dal Mac al tuo dispositivo: Uplink non ha server suoi.</p>
   <p><a href="scarica/Uplink.dmg">Scarica Uplink per Mac</a> (macOS 14 o successivo). Gli aggiornamenti arrivano da soli.</p>
-  <p>Serve anche Uplink sull'iPad, che si collega a questo Mac.</p>
+  <p>Serve anche l'app Uplink sull'iPad o sull'iPhone.</p>
 </main>
 </body>
 </html>
