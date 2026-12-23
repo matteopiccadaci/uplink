@@ -3,6 +3,23 @@
     <channel>
         <title>Uplink</title>
         <item>
+            <title>0.8.2</title>
+            <pubDate>Tue, 22 Dec 2026 21:59:35 +0100</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.8.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink-0.8.2.html</sparkle:releaseNotesLink>
+            <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink-0.8.2.zip" length="3573882" type="application/octet-stream" sparkle:edSignature="xc9RJKwhVfO0KSFC6fHYJfoeBJ9qutAli7X15QVFCUmNCIW4hdznLr/MZ5J5t/6/LDvFiAtZ/dwbBbsLIU/pDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink16-14.delta" sparkle:deltaFrom="14" length="521630" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HHj7T49dnvMVWtldEotuTzJPrnTifr+BUlnc4FBmFu+DD7alLypMQ8niKh7vkdqlU2SQvRpatB/p2WFTiXoUCg=="/>
+                <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink16-12.delta" sparkle:deltaFrom="12" length="795062" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bGytoKeuZ1/3kkfp44CAm5dHx03FUfGLXZoOCnB+gIaG1wUS7A0Z9x8X4q+xWPoB/kqcw9sN241VUxjyLYTECQ=="/>
+                <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink16-11.delta" sparkle:deltaFrom="11" length="800510" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AwRHCCKp1zh3PZMYShFTAwrUjk/wr4GoBsVCQWqEI7homF4u6IzIbxhZ38e6o6TmbDpeWHZB7B7fRVPk+3+8BA=="/>
+                <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink16-10.delta" sparkle:deltaFrom="10" length="814954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tc8rLVrCuKxv6mn9XJTMZeudv53z4I95JKi2TZy9bUvAe3yQOdDYIjnU2V9+HBUFgNtJa7/SmUGx5n2roj7mCQ=="/>
+                <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink16-9.delta" sparkle:deltaFrom="9" length="1012462" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GdnXS4qmgdGhFhYPCyc4jdJt+2ItDnfBeeGgWLptSOFRvDlH5mG3yDnB7Y1CZ+rMw9E7k3nflT4MIuIqY93eCg=="/>
+            </sparkle:deltas>
+            <sparkle:releaseNotesLink>https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink-0.8.2.html</sparkle:releaseNotesLink>
+        </item>
+        <item>
             <title>0.8.0</title>
             <pubDate>Tue, 22 Dec 2026 18:55:19 +0100</pubDate>
             <sparkle:version>14</sparkle:version>
@@ -32,22 +49,6 @@
                 <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink12-9.delta" sparkle:deltaFrom="9" length="656874" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cOfqvKSaI0U0gz4Tu5QMPFMzkRqD0W0pCUkMWvQu38cHIFQXXEUQd8RJHv1R6PVMcr/k/LEFVYzlbRXt5eDsCQ=="/>
                 <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink12-8.delta" sparkle:deltaFrom="8" length="827406" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="w0Lpgp7qWzpGUxudq7ECYKwPBfvN4uuXAZiDH+BeXyguZNHeW2gcCsSG+uWH2EDdjQiF18IPQHPnZFFcCBxPBw=="/>
                 <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink12-7.delta" sparkle:deltaFrom="7" length="828482" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yGR5eNr4454p/Ktmes6UuuXx/JC7cPSxlnAQF6WPkpd0HS+oyaYXab9aIFx8qlKw8om9PNvubFSPovs7tOIhBA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.7.1</title>
-            <pubDate>Tue, 22 Dec 2026 07:25:07 +0100</pubDate>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink-0.7.1.html</sparkle:releaseNotesLink>
-            <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink-0.7.1.zip" length="3281613" type="application/octet-stream" sparkle:edSignature="XjNCWskLl+7WIsYeXNdztpQK3EVxsyHO5US5QMZwkuOQBDYTPuaGClV3M7E0qfA9IARV5mRhjizRJGhYl5JnDw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink11-10.delta" sparkle:deltaFrom="10" length="98454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4ZM36MbRNtWZG458CJSAhQroGzat2MoQijxx1F3sh+yToQfM87QDrrOidx3KJQgNp9i+ypZGMIPnNHqH15ZlAg=="/>
-                <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink11-9.delta" sparkle:deltaFrom="9" length="653766" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JlufGnPI6jfdTTdVCxIKacTCCP9xGMzbvTCIJOi95I8DVRx4MhbBO/zbntMuJizROx2YEq3ewfaGFD4NZL0yDw=="/>
-                <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink11-8.delta" sparkle:deltaFrom="8" length="820954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jT4jwkPHTQX8mvKZJj65g7p9hiMynnpQBol3E27xZ2sg45JFd7WoI1J89wm4sdxzgObv+N3b+tuayJ+sJ0AIDQ=="/>
-                <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink11-7.delta" sparkle:deltaFrom="7" length="824030" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8Ij9tmVFt7bfNZQZnNfRI2y7UPxxmqEYStB9uh8xxig822QRiAAUPNLvh2/OrofudPjhCVqEPq4p3SV7RWCFBA=="/>
-                <enclosure url="https://matteopiccadaci.github.io/uplink/aggiornamenti/Uplink11-6.delta" sparkle:deltaFrom="6" length="842978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1KAPjGNfNCVvUtibn0dy2G1aFkAVZnk3SGZAf0ADSjpD0vV+O4i+HGqj9VVDupyFwtaNUGbLfA8uG+Hsk643BA=="/>
             </sparkle:deltas>
         </item>
     </channel>
