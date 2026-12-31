@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="#FFFFFF"/>
+      <circle cx="778" cy="664" r="128" fill="#000000"/>
+    </mask>
+    <clipPath id="macshape">
+      <rect x="64" y="64" width="896" height="896" rx="202"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#macshape)">
+    <g transform="translate(64 64) scale(0.875)">
+      <rect width="1024" height="1024" fill="#1C1C1E"/>
+      <g mask="url(#gap)">
+        <path d="M212 262h544a64 64 0 0 1 64 64v26H148v-26a64 64 0 0 1 64-64z" fill="#CFCFD6"/>
+        <path d="M148 352h672v266a64 64 0 0 1-64 64H212a64 64 0 0 1-64-64z" fill="#F4F4F6"/>
+      </g>
+      <circle cx="778" cy="664" r="92" fill="#30D158"/>
+    </g>
+  </g>
+</svg>
