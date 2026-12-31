@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="color-scheme" content="light dark"><style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,sans-serif;margin:12px}h3{margin:.2em 0 .4em}ul{padding-left:1.2em;margin:.2em 0}</style></head>
+<body>
+<h3>Uplink 0.9.42</h3>
+<ul>
+  <li><b>Fluidità su schermi 4K, 5K e monitor scalati:</b> il Mac ospite mantiene invariata la geometria HiDPI dello schermo virtuale, ma ridimensiona il flusso catturato sopra i 6 MP (ad esempio 4608×2592 → 3264×1836 in 4:4:4), porta il compositor virtuale a 60 Hz sui display oltre 6,2 MP e riduce automaticamente la risoluzione se il codificatore supera il budget dei 60 fps. Gli iPad e i MacBook fino a 14″ restano in 1:1 nativo.</li>
+  <li><b>Decodifica immediata su macOS anche con cuscinetto attivo:</b> nelle sessioni Mac da Mac la pipeline video mantiene la decodifica a bassa latenza anche durante gli interventi del cuscinetto di rete, evitando il raddoppio dei tempi di decodifica e i fotogrammi in ritardo.</li>
+  <li><b>Spegnimento istantaneo del Wi-Fi diretto:</b> non appena i canali UDP e bulk si registrano, l’host chiude subito il listener AWDL senza attendere i 5 secondi iniziali, eliminando gli scatti in apertura di sessione.</li>
+</ul>
+</body></html>
